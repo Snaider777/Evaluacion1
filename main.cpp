@@ -5,6 +5,20 @@ using namespace std;
 #include "Abono.h"
 #include "Cuenta.h"
 #include "stdlib.h"
+
+void limpiarPantalla(){
+#ifdef _WIN32
+    system("cls");
+#else
+    system("clear");
+#endif
+}
+
+void pausar(){
+    cout << "Presione Enter para continuar...";
+    cin.ignore(10000, '\n');
+    cin.get();
+}
 int menu(){
     int op=0;
     cout << "MENU DE OPCIONES\n";
@@ -96,7 +110,7 @@ int main()
     Abono *abono;
     int opc=0, contClientes=0, contCuentas=0, idCliente=0, contAbono=0, idCuenta=0;
     do{
-        system("cls");
+        limpiarPantalla();
         opc=menu();
         switch(opc){
             case 1:
@@ -210,7 +224,7 @@ int main()
                 cout << "Opcion no valida ingrese un numero dentro del rango de opciones habilitadas\n";
                 break;
         }
-        system("pause");
+        pausar();
     }while(opc!=7);
     return 0;
 }

@@ -1,16 +1,16 @@
 #ifndef CLIENTE_H_INCLUDED
 #define CLIENTE_H_INCLUDED
-#include <string.h>
+#include <string>
 class Cliente{
     private:
         int idCLiente;
-        string nombre;
-        string apellido;
+        std::string nombre;
+        std::string apellido;
     public:
-        Cliente(int,string,string);
+        Cliente(int,std::string,std::string);
         int getIdCLiente();
-        string getNombre();
-        string getApellido();
+        std::string getNombre();
+        std::string getApellido();
 };
 
 

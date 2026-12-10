@@ -8,6 +8,8 @@ using namespace std;
 Cuenta::Cuenta(int n, Cliente *c){
     this->numeroCuenta=n;
     this->cliente=c;
+    this->saldo=0;
+    this->contadorAbono=0;
 }
 int Cuenta::getNumeroCuenta(){
     return this->numeroCuenta;
